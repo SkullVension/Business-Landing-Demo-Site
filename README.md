@@ -21,3 +21,11 @@ A simple, lightweight web utility project.
 
 ## 📜 License
 MIT License
+
+---
+
+## 🔄 Redesign
+
+- Premium navy/emerald visual overhaul with a new hero and floating stat card
+- Redesigned services, stats band, about, and testimonial sections
+- Instagram-focused contact CTA and a fully responsive layout

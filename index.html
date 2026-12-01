@@ -1,76 +1,146 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Premium Business Landing Page Demo</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <title>PremiumCo — Digital Growth for Modern Brands</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PremiumCo helps modern companies grow with brand identity, web design and digital marketing strategy." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <!-- NAVBAR -->
   <nav class="navbar">
-    <div class="logo">PremiumCo</div>
+    <a href="#top" class="logo"><span class="logo-mark"></span> PremiumCo</a>
     <div class="nav-links">
       <a href="#services">Services</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </div>
+    <a href="#contact" class="nav-cta">Get started</a>
   </nav>
 
-  <!-- HERO -->
-  <section class="hero">
+  <header class="hero" id="top">
     <div class="hero-text">
-      <h1>Elevate Your Business</h1>
-      <p>Professional solutions for modern companies. Websites, branding, and digital strategy at premium level.</p>
-      <a href="#contact" class="btn-primary">Get Started</a>
+      <span class="eyebrow"><span class="dot"></span> Digital studio for ambitious brands</span>
+      <h1>Elevate your business with <span class="grad">premium</span> digital experiences.</h1>
+      <p>Websites, branding, and digital strategy crafted to make modern companies look sharp — and convert better.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn primary">Start a project</a>
+        <a href="#services" class="btn ghost">Explore services</a>
+      </div>
+      <ul class="hero-trust">
+        <li><strong>120+</strong><span>Projects delivered</span></li>
+        <li><strong>8 yrs</strong><span>Studio experience</span></li>
+        <li><strong>4.9/5</strong><span>Client rating</span></li>
+      </ul>
     </div>
-    <div class="hero-image">
-      <img src="image.jpg" alt="Business Illustration">
-    </div>
-  </section>
 
-  <!-- SERVICES -->
-  <section id="services" class="services">
-    <h2>Our Premium Services</h2>
+    <div class="hero-visual">
+      <div class="hero-image">
+        <img src="image.jpg" alt="PremiumCo business presentation" />
+      </div>
+      <div class="float-card">
+        <span class="float-icon">▲</span>
+        <div>
+          <strong>+38% conversions</strong>
+          <small>average after redesign</small>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="logo-strip" aria-hidden="true">
+    <span>Brand strategy</span><i></i><span>Web design</span><i></i><span>Development</span><i></i><span>Marketing</span><i></i><span>Content</span>
+  </div>
+
+  <section class="services" id="services">
+    <div class="section-head">
+      <span class="eyebrow center">What we do</span>
+      <h2>Our premium services</h2>
+      <p>Full-service design and growth — everything your brand needs in one place.</p>
+    </div>
+
     <div class="service-grid">
-      <div class="service-card">
+      <article class="service-card">
+        <span class="num">01</span>
+        <div class="service-icon">◈</div>
         <h3>Brand Identity</h3>
-        <p>Logos, color palettes, and full brand identity design for a strong market presence.</p>
-      </div>
-      <div class="service-card">
-        <h3>Web Design & Dev</h3>
-        <p>Modern, fast, and fully responsive websites tailored to your business.</p>
-      </div>
-      <div class="service-card">
+        <p>Logos, colour palettes, and full brand identity design that gives you a strong, memorable market presence.</p>
+        <a href="#contact" class="link-arrow">Let's talk <span>→</span></a>
+      </article>
+
+      <article class="service-card featured">
+        <span class="num">02</span>
+        <div class="service-icon">◐</div>
+        <h3>Web Design &amp; Development</h3>
+        <p>Modern, fast, and fully responsive websites tailored to your business goals and built to convert.</p>
+        <a href="#contact" class="link-arrow">Let's talk <span>→</span></a>
+      </article>
+
+      <article class="service-card">
+        <span class="num">03</span>
+        <div class="service-icon">◆</div>
         <h3>Marketing Strategy</h3>
-        <p>Digital marketing, social media campaigns, and growth strategies for maximum impact.</p>
-      </div>
+        <p>Digital marketing, social campaigns, and growth strategy engineered for maximum impact and reach.</p>
+        <a href="#contact" class="link-arrow">Let's talk <span>→</span></a>
+      </article>
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section id="about" class="about">
-    <h2>About Us</h2>
-    <p>
-      PremiumCo is a team of creative professionals dedicated to elevating brands. We combine design, strategy, and technology to deliver results that impress and convert.
-    </p>
+  <section class="stats">
+    <div class="stats-inner">
+      <div class="stat"><strong>120+</strong><span>Projects shipped</span></div>
+      <div class="stat"><strong>40+</strong><span>Happy clients</span></div>
+      <div class="stat"><strong>15</strong><span>Countries served</span></div>
+      <div class="stat"><strong>98%</strong><span>Would recommend</span></div>
+    </div>
   </section>
 
-  <!-- CONTACT -->
-  <section id="contact" class="contact">
-    <h2>Connect With Us</h2>
-    <p>Follow us on Instagram for updates and inquiries:</p>
-    <a href="https://www.instagram.com/SkullVension/" target="_blank" class="btn-instagram">
-      @SkullVension
-    </a>
+  <section class="about" id="about">
+    <div class="about-copy">
+      <span class="eyebrow">About us</span>
+      <h2>Design, strategy and technology — under one roof.</h2>
+      <p>
+        PremiumCo is a team of creative professionals dedicated to elevating brands. We combine
+        design, strategy, and technology to deliver results that impress and convert.
+      </p>
+      <ul class="check-list">
+        <li>Senior designers on every project</li>
+        <li>Transparent, fixed-scope pricing</li>
+        <li>Launch in weeks, not months</li>
+      </ul>
+    </div>
+    <blockquote class="about-quote">
+      <p>“PremiumCo rebuilt our site and brand in four weeks. Inquiries doubled the month we launched.”</p>
+      <footer><span class="avatar">JL</span><div><strong>Jordan Lee</strong><small>Founder, Northwind</small></div></footer>
+    </blockquote>
   </section>
 
-  <footer>
-    <p>© 2026 PremiumCo — All rights reserved</p>
+  <section class="contact" id="contact">
+    <div class="contact-card">
+      <span class="eyebrow center light">Let's build something</span>
+      <h2>Ready to elevate your brand?</h2>
+      <p>Tell us about your project. We usually reply within one business day.</p>
+      <div class="contact-actions">
+        <a href="https://www.instagram.com/SkullVension/" target="_blank" rel="noopener" class="btn instagram">
+          Message @SkullVension
+        </a>
+        <a href="mailto:hello@premiumco.demo" class="btn ghost light">hello@premiumco.demo</a>
+      </div>
+      <p class="contact-note">Follow along on Instagram for updates, work-in-progress and behind-the-scenes.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <a href="#top" class="logo"><span class="logo-mark"></span> PremiumCo</a>
+    <p>© <span id="year"></span> PremiumCo — All rights reserved · Demo website</p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
-
